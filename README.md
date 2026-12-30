@@ -1,32 +1,44 @@
 <div align="center">
 
-# Hi, I'm Baraka Kileo 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=220&section=header&text=Baraka%20Kileo&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Music%20%E2%80%A2%20Finance%20%E2%80%A2%20Everyday%20Web&descAlignY=58&animation=fadeIn" width="100%" alt="Baraka Kileo" />
 
-### Building apps for music, finance and the everyday web
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Baraka+%F0%9F%91%8B;I+build+Android+music+apps;I+work+on+finance+tools;Kotlin+%E2%80%A2+TypeScript+%E2%80%A2+Python" alt="Typing intro" />
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+## 🛠️ Tech stack
 
-</div>
-
----
+<img src="https://skillicons.dev/icons?i=kotlin,ts,python,html,androidstudio,git,github" alt="Kotlin, TypeScript, Python, HTML, Android Studio, Git, GitHub" />
 
 ## 🚀 Featured projects
 
-| Project | What it does |
-| --- | --- |
-| 🎵 [**meth-releases**](https://github.com/Baraka-kileo/meth-releases) | YouTube Music + Spotify in one Android app |
-| 🎧 [**music-app**](https://github.com/Baraka-kileo/music-app) | Android music app with Classic and Immersive looks |
-| 🧾 [**proofflow**](https://github.com/Baraka-kileo/proofflow) | Privacy-first, explainable invoice-finance evidence workflow |
-| 🧩 [**chassis-extensions**](https://github.com/Baraka-kileo/chassis-extensions) | Ready-made extension files for Chassis |
+<table>
+<tr>
+<td width="50%" align="center">
+<h3>🎵 <a href="https://github.com/Baraka-kileo/meth-releases">M.E.T.H</a></h3>
+<p>YouTube Music + Spotify in one Android app</p>
+</td>
+<td width="50%" align="center">
+<h3>🎧 <a href="https://github.com/Baraka-kileo/music-app">music-app</a></h3>
+<p>Android music app with Classic and Immersive looks</p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<h3>🧾 <a href="https://github.com/Baraka-kileo/proofflow">proofflow</a></h3>
+<p>Privacy-first, explainable invoice-finance evidence workflow</p>
+</td>
+<td width="50%" align="center">
+<h3>🧩 <a href="https://github.com/Baraka-kileo/chassis-extensions">chassis-extensions</a></h3>
+<p>Ready-made extension files for Chassis</p>
+</td>
+</tr>
+</table>
 
----
+## 📈 Activity
 
-<div align="center">
+<img src="https://streak-stats.demolab.com?user=Baraka-kileo&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 ⭐ *Thanks for stopping by. Have a look around!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=110&section=footer" width="100%" alt="" />
 
 </div>
